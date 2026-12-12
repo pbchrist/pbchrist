@@ -4,8 +4,9 @@
 Founder-led B2B seller and former consulting partner who scopes, demos, and deploys practical AI, competitive-intelligence, and outbound-signal workflows for technical and executive buyers.
 
 - **Email:** patrick@iconic.onl
+- **GTM & Track Record:** [iconic.onl/gtm](https://iconic.onl/gtm/)
 - **LinkedIn:** [linkedin.com/in/becomeiconic](https://www.linkedin.com/in/becomeiconic/)
-- **Work & Case Studies:** [iconic.onl](https://iconic.onl/)
+- **ICONIC:** [iconic.onl](https://iconic.onl/)
 
 ---
 
